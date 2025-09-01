@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Anna University",
+    "address": "Chennai, Tamil Nadu, India",
+    "latitude": 13.052422,
+    "longitude": 80.207220,
+    "website": "https://www.annauniv.edu/"
+  },
+  {
+    "name": "IIT Madras",
+    "address": "Chennai, Tamil Nadu, India",
+    "latitude": 13.010366,
+    "longitude": 80.232618,
+    "website": "https://www.iitm.ac.in/"
+  },
+  {
+    "name": "The Madras Christian College",
+    "address": "Chennai, Tamil Nadu, India",
+    "latitude": 13.049028,
+    "longitude": 80.202086,
+    "website": "https://www.mcc.ac.in/"
+  },
+  {
+    "name": "Loyola College, Chennai",
+    "address": "Chennai, Tamil Nadu, India",
+    "latitude": 13.036889,
+    "longitude": 80.223056,
+    "website": "https://www.loyolacollege.edu/"
+  },
+  {
+    "name": "SRM Institute of Science and Technology",
+    "address": "Chennai, Tamil Nadu, India",
+    "latitude": 12.823043,
+    "longitude": 80.230044,
+    "website": "https://www.srmuniv.ac.in/"
+  }
+]
